@@ -28,8 +28,6 @@ images/services/         One interface illustration per service (home cards + se
                          WebP 560/900
 images/editorial/        Still lifes for Process, Resources, the 404 page and the dark closing block
                          of the footer (WebP, two widths each)
-src/assets/              Source files that are not served: the full-size cutouts of the About
-                         portrait and the hero still life, to export new sizes from
 images/work/             Project screenshots (WebP, 640/1200 wide + menu thumbnails)
 images/certs/            Certificate thumbnails (WebP); the originals are in certs/
 certs/                   Original certificate files (PDF / JPG)
