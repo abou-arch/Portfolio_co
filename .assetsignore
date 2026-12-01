@@ -20,3 +20,6 @@ images/abou.png
 # Page sources and the build script (the generated .html files are what ships)
 src
 tools
+
+# genjutsu bunshin working files
+.bunshin

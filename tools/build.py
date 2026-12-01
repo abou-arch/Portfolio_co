@@ -55,7 +55,9 @@ MARK = ('<svg class="mark" viewBox="0 0 64 64" aria-hidden="true">'
         '<path fill="currentColor" d="M30.2 5L33 10.6L16.8 55H13.2ZM30.2 5H35.8L52.8 55H43.6ZM22.9 37.2H39V40H21.9ZM9 53.6H21.2V56H9ZM38.6 53.6H57.4V56H38.6Z"/>'
         '<path class="star" d="M26 42.4Q26.6 47.1 31.3 47.7Q26.6 48.3 26 53Q25.4 48.3 20.7 47.7Q25.4 47.1 26 42.4Z"/></svg>')
 
-FONTS = 'https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..600&display=swap'
+# self-hosted latin subsets (fonts/): no third-party request, and the CSP only needs font-src 'self'
+FONTS = ('dmsans.woff2',)
+FONTS_HOME = ('dmsans.woff2', 'ebgaramond-normal.woff2', 'ebgaramond-italic.woff2')
 
 
 T = {
@@ -246,6 +248,8 @@ def head(meta, c):
         alts = (f'\n<link rel="alternate" hreflang="en" href="{page_url(en_path)}">'
                 f'\n<link rel="alternate" hreflang="fr" href="{page_url(fr_path)}">'
                 f'\n<link rel="alternate" hreflang="x-default" href="{page_url(en_path)}">')
+    preload = '\n'.join(f'<link rel="preload" href="{b}fonts/{f}" as="font" type="font/woff2" crossorigin>'
+                         for f in (FONTS_HOME if c.home else FONTS))
     return f'''<!DOCTYPE html>
 <html lang="{c.lang}" class="no-js">
 <head>
@@ -271,12 +275,10 @@ def head(meta, c):
 
 <link rel="icon" href="{b}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{b}apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="{FONTS}" rel="stylesheet">
+{preload}
 <link rel="stylesheet" href="{b}style.css">{meta.get('extra_head','')}
 </head>
-<body>
+<body{' class="home"' if c.home else ''}>
 '''
 
 
@@ -301,5 +303,26 @@ def build():
         print('wrote', meta['path'])
 
 
+# Launch guard: facts only the owner can settle. Each build lists them; `--strict` fails the
+# build while any is open. Remove a line once it is answered (and the pages updated).
+OPEN_FACTS = [
+    'Proposal promise: "within 48 hours" or "within 48 working hours" (home step 02, What happens next 03)?',
+    'Project type select: may a neutral first option ("Not sure yet") be sent to the Make scenario?',
+    'Contact address: keep the Gmail address or use one on aboucamara.org?',
+]
+
+
+def launch_guard(strict=False):
+    if not OPEN_FACTS:
+        return
+    print('\nlaunch guard: %d fact(s) still open' % len(OPEN_FACTS))
+    for f in OPEN_FACTS:
+        print('  - ' + f)
+    if strict:
+        raise SystemExit('launch guard: --strict and facts are open')
+
+
 if __name__ == '__main__':
+    import sys
     build()
+    launch_guard('--strict' in sys.argv)

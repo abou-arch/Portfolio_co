@@ -22,3 +22,6 @@ data/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# genjutsu bunshin working files (never shipped)
+.bunshin/

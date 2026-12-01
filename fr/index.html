@@ -27,14 +27,14 @@
 
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..600&display=swap" rel="stylesheet">
+<link rel="preload" href="../fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/ebgaramond-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/ebgaramond-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
-<link rel="preload" as="image" type="image/webp" imagesrcset="../images/hero/still-life-hero-640.webp 640w, ../images/hero/still-life-hero-900.webp 900w, ../images/hero/still-life-hero-1100.webp 1100w" imagesizes="(min-width: 1600px) 840px, (min-width: 1200px) 54vw, (min-width: 720px) 620px, 86vw" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" imagesrcset="../images/hero/still-life-hero-640.webp 640w, ../images/hero/still-life-hero-900.webp 900w, ../images/hero/still-life-hero-1100.webp 1100w" imagesizes="(min-width: 1600px) 840px, (min-width: 1200px) 54vw, (min-width: 720px) 620px, 74vw" fetchpriority="high">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://aboucamara.org/#website","url":"https://aboucamara.org/","name":"Abou Camara","inLanguage":["en","fr"],"publisher":{"@id":"https://aboucamara.org/#person"}},{"@type":"Person","@id":"https://aboucamara.org/#person","name":"Abou Camara","url":"https://aboucamara.org/","jobTitle":"Consultant et développeur","image":"https://aboucamara.org/images/about/about-portrait-677.webp","address":{"@type":"PostalAddress","addressLocality":"Fès","addressCountry":"MA"},"knowsLanguage":["en","fr"],"knowsAbout":["Stratégie","Systèmes de vente","Développement web","Automatisation","Product design"],"sameAs":["https://www.linkedin.com/in/abou-camara-3b731b380/","https://github.com/abou-arch"]}]}</script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Aller au contenu</a>
 <div class="progress" aria-hidden="true"></div>
 
@@ -86,200 +86,204 @@
 <!-- ═════════ HERO ═════════ -->
 <section class="hero" id="top">
   <div class="wrap hero-top fade-up">
-    <p class="eyebrow">Pour les petites entreprises et les boutiques en ligne</p>
+    <p class="cat">Petites entreprises et boutiques en ligne</p>
     <p class="hero-meta"><span>Fès, Maroc</span><span class="clock" data-clock data-tz="Africa/Casablanca" hidden></span><button class="marquee-toggle" type="button" aria-pressed="false" aria-label="Mettre en pause l&rsquo;animation du nom"><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="3" width="4.5" height="18" rx="1"/><rect x="14.5" y="3" width="4.5" height="18" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17a1 1 0 001.5.86l14-8.5a1 1 0 000-1.72l-14-8.5A1 1 0 006 3.5z"/></svg></button></p>
   </div>
   <div class="hero-stage">
     <div class="marquee fade-up" aria-hidden="true"><div class="marquee-track"><span>Abou Camara<svg viewBox="20.7 42.4 10.6 10.6" aria-hidden="true"><path d="M26 42.4Q26.6 47.1 31.3 47.7Q26.6 48.3 26 53Q25.4 48.3 20.7 47.7Q25.4 47.1 26 42.4Z"/></svg></span><span>Abou Camara<svg viewBox="20.7 42.4 10.6 10.6" aria-hidden="true"><path d="M26 42.4Q26.6 47.1 31.3 47.7Q26.6 48.3 26 53Q25.4 48.3 20.7 47.7Q25.4 47.1 26 42.4Z"/></svg></span><span>Abou Camara<svg viewBox="20.7 42.4 10.6 10.6" aria-hidden="true"><path d="M26 42.4Q26.6 47.1 31.3 47.7Q26.6 48.3 26 53Q25.4 48.3 20.7 47.7Q25.4 47.1 26 42.4Z"/></svg></span><span>Abou Camara<svg viewBox="20.7 42.4 10.6 10.6" aria-hidden="true"><path d="M26 42.4Q26.6 47.1 31.3 47.7Q26.6 48.3 26 53Q25.4 48.3 20.7 47.7Q25.4 47.1 26 42.4Z"/></svg></span><span>Abou Camara<svg viewBox="20.7 42.4 10.6 10.6" aria-hidden="true"><path d="M26 42.4Q26.6 47.1 31.3 47.7Q26.6 48.3 26 53Q25.4 48.3 20.7 47.7Q25.4 47.1 26 42.4Z"/></svg></span><span>Abou Camara<svg viewBox="20.7 42.4 10.6 10.6" aria-hidden="true"><path d="M26 42.4Q26.6 47.1 31.3 47.7Q26.6 48.3 26 53Q25.4 48.3 20.7 47.7Q25.4 47.1 26 42.4Z"/></svg></span></div></div>
-    <figure class="hero-still"><img src="../images/hero/still-life-hero-1100.webp" srcset="../images/hero/still-life-hero-640.webp 640w, ../images/hero/still-life-hero-900.webp 900w, ../images/hero/still-life-hero-1100.webp 1100w" sizes="(min-width: 1600px) 840px, (min-width: 1200px) 54vw, (min-width: 720px) 620px, 86vw" alt="" width="1100" height="875" fetchpriority="high"></figure>
+    <figure class="hero-still">
+      <img src="../images/hero/still-life-hero-1100.webp" srcset="../images/hero/still-life-hero-640.webp 640w, ../images/hero/still-life-hero-900.webp 900w, ../images/hero/still-life-hero-1100.webp 1100w" sizes="(min-width: 1600px) 840px, (min-width: 1200px) 54vw, (min-width: 720px) 620px, 74vw" alt="" width="1100" height="875" fetchpriority="high">
+      <figcaption class="cat"><span class="no">Objet 00</span> <span class="cap-m">Basalte, verre fumé, laiton, une tablette</span><span class="sep" aria-hidden="true"> · </span><span class="cap-x">Le système à l’œuvre</span></figcaption>
+    </figure>
   </div>
   <div class="wrap hero-foot">
-    <div class="hero-head">
-      <h1 class="hero-title fade-up d2">Je construis des systèmes qui vous amènent des clients<span class="dot">.</span></h1>
-      <ol class="hero-disc fade-up d3" aria-label="Disciplines"><li><span>01</span>Stratégie</li><li><span>02</span>Systèmes de vente</li><li><span>03</span>Développement &amp; automatisation</li><li><span>04</span>Product design</li></ol>
-    </div>
+    <h1 class="hero-title fade-up d2">Je construis des systèmes qui vous amènent des <em>clients.</em></h1>
     <div class="hero-intro">
       <p class="lead fade-up d3">Je suis Abou, consultant et développeur. J’aide les petites entreprises et les boutiques en ligne à transformer plus de visiteurs en clients&nbsp;: une offre claire, un site qu’on comprend tout de suite, et des automatisations qui relancent chaque prospect à votre place.</p>
-      <div class="actions fade-up d4">
-        <a href="#contact" class="btn btn-gold">Travailler ensemble <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="../work.html" class="link">Voir les projets <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="actions fade-up d3">
+        <a href="#contact" class="btn btn-gold">Parlez-moi de votre projet <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#work" class="link">Voir les projets <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
+    <ol class="hero-index fade-up d4" aria-label="Disciplines">
+      <li><a href="#strategy"><span class="no">N°&nbsp;01</span> Conseil &amp; Stratégie</a></li>
+      <li><a href="#sales-systems"><span class="no">N°&nbsp;02</span> Systèmes de vente</a></li>
+      <li><a href="#development"><span class="no">N°&nbsp;03</span> Développement &amp; Automatisation</a></li>
+      <li><a href="#product-design"><span class="no">N°&nbsp;04</span> Product Design</a></li>
+    </ol>
   </div>
 </section>
 
-<!-- ═════════ SERVICES ═════════ -->
+<!-- ═════════ (01) SERVICES ═════════ -->
 <section id="services" class="ruled">
   <div class="wrap">
     <div class="sec-head split">
       <div>
-        <p class="eyebrow rv">Ce que je fais</p>
+        <p class="cat rv"><span class="no">(01)</span> Ce que je fais</p>
         <h2 class="h2 rv">Quatre disciplines. <em>Un seul système.</em></h2>
       </div>
       <p class="lead rv">Avoir plus de clients dépend en général de quatre choses qui fonctionnent ensemble&nbsp;: une offre claire, un site qu’on comprend, une façon de relancer chaque prospect, et des outils qui prennent en charge le travail répétitif. Je m’occupe des quatre, pour que rien ne se perde entre elles.</p>
     </div>
+    <p class="cat key rv">Chaque discipline porte une matière des natures mortes&nbsp;: le basalte pour la stratégie, le verre fumé pour la vente, le laiton pour le développement, le calcaire pour le design.</p>
 
-    <div class="thread rv" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <div class="disc-chain">
-      <article class="disc rv" id="strategy">
-        <a class="disc-media" href="service-strategy.html" tabindex="-1" aria-hidden="true"><img src="../images/services/strategy-560.webp" srcset="../images/services/strategy-560.webp 560w, ../images/services/strategy-900.webp 900w" sizes="(min-width: 1120px) 280px, (min-width: 720px) 46vw, 100vw" alt="" width="560" height="700" loading="lazy" decoding="async"></a>
-        <div class="disc-top"><span class="disc-n">01</span></div>
-        <h3>Conseil &amp; Stratégie</h3>
+    <div class="entries">
+      <article class="entry rv" id="strategy">
+        <a class="entry-media" href="service-strategy.html" tabindex="-1" aria-hidden="true"><img src="../images/services/strategy-560.webp" srcset="../images/services/strategy-560.webp 560w, ../images/services/strategy-900.webp 900w" sizes="(min-width: 1120px) 280px, (min-width: 720px) 46vw, 100vw" alt="" width="560" height="700" loading="lazy" decoding="async"></a>
+        <p class="cat"><span class="no">N°&nbsp;01</span> Basalte</p>
+        <h3><a href="service-strategy.html">Conseil &amp; Stratégie</a></h3>
         <p>Avant de construire quoi que ce soit, on définit à qui vous vendez et par quoi commencer.</p>
-        <ul class="checks">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Audit et recommandations</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Positionnement et clarification de l’offre</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Feuille de route et priorités</li>
+        <ul class="deliv">
+          <li>Audit et recommandations</li>
+          <li>Positionnement et clarification de l’offre</li>
+          <li>Feuille de route et priorités</li>
         </ul>
-        <a class="link disc-more" href="service-strategy.html">En savoir plus<span class="sr-only">&nbsp;: Conseil &amp; Stratégie</span> <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="link entry-more" href="service-strategy.html">En savoir plus<span class="sr-only">&nbsp;: Conseil &amp; Stratégie</span> <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
-      <article class="disc rv" id="sales-systems">
-        <a class="disc-media" href="service-sales-systems.html" tabindex="-1" aria-hidden="true"><img src="../images/services/sales-systems-560.webp" srcset="../images/services/sales-systems-560.webp 560w, ../images/services/sales-systems-900.webp 900w" sizes="(min-width: 1120px) 280px, (min-width: 720px) 46vw, 100vw" alt="" width="560" height="700" loading="lazy" decoding="async"></a>
-        <div class="disc-top"><span class="disc-n">02</span></div>
-        <h3>Systèmes de vente</h3>
+      <article class="entry rv" id="sales-systems">
+        <a class="entry-media" href="service-sales-systems.html" tabindex="-1" aria-hidden="true"><img src="../images/services/sales-systems-560.webp" srcset="../images/services/sales-systems-560.webp 560w, ../images/services/sales-systems-900.webp 900w" sizes="(min-width: 1120px) 280px, (min-width: 720px) 46vw, 100vw" alt="" width="560" height="700" loading="lazy" decoding="async"></a>
+        <p class="cat"><span class="no">N°&nbsp;02</span> Verre fumé</p>
+        <h3><a href="service-sales-systems.html">Systèmes de vente</a></h3>
         <p>Une façon de collecter les prospects et de les trier, pour appeler d’abord les plus sérieux au lieu de suivre la liste dans l’ordre.</p>
-        <ul class="checks">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Capture et qualification des prospects</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Tunnels de vente et relances automatiques</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Suivi du pipeline dans un CRM ou Google Sheets</li>
+        <ul class="deliv">
+          <li>Capture et qualification des prospects</li>
+          <li>Tunnels de vente et relances automatiques</li>
+          <li>Suivi du pipeline dans un CRM ou Google Sheets</li>
         </ul>
-        <a class="link disc-more" href="service-sales-systems.html">En savoir plus<span class="sr-only">&nbsp;: Systèmes de vente</span> <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="link entry-more" href="service-sales-systems.html">En savoir plus<span class="sr-only">&nbsp;: Systèmes de vente</span> <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
-      <article class="disc rv" id="development">
-        <a class="disc-media" href="service-development.html" tabindex="-1" aria-hidden="true"><img src="../images/services/development-560.webp" srcset="../images/services/development-560.webp 560w, ../images/services/development-900.webp 900w" sizes="(min-width: 1120px) 280px, (min-width: 720px) 46vw, 100vw" alt="" width="560" height="700" loading="lazy" decoding="async"></a>
-        <div class="disc-top"><span class="disc-n">03</span></div>
-        <h3>Développement &amp; Automatisation</h3>
+      <article class="entry rv" id="development">
+        <a class="entry-media" href="service-development.html" tabindex="-1" aria-hidden="true"><img src="../images/services/development-560.webp" srcset="../images/services/development-560.webp 560w, ../images/services/development-900.webp 900w" sizes="(min-width: 1120px) 280px, (min-width: 720px) 46vw, 100vw" alt="" width="560" height="700" loading="lazy" decoding="async"></a>
+        <p class="cat"><span class="no">N°&nbsp;03</span> Laiton</p>
+        <h3><a href="service-development.html">Développement &amp; Automatisation</a></h3>
         <p>Des sites et des outils faciles à maintenir, et des automatisations pour le travail répétitif qui vous prend des heures chaque semaine.</p>
-        <ul class="checks">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Sites et applications web</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Intégrations d’API et workflows</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Traitement de données et tâches assistées par IA</li>
+        <ul class="deliv">
+          <li>Sites et applications web</li>
+          <li>Intégrations d’API et workflows</li>
+          <li>Traitement de données et tâches assistées par IA</li>
         </ul>
-        <a class="link disc-more" href="service-development.html">En savoir plus<span class="sr-only">&nbsp;: Développement &amp; Automatisation</span> <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="link entry-more" href="service-development.html">En savoir plus<span class="sr-only">&nbsp;: Développement &amp; Automatisation</span> <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
-      <article class="disc rv" id="product-design">
-        <a class="disc-media" href="service-product-design.html" tabindex="-1" aria-hidden="true"><img src="../images/services/product-design-560.webp" srcset="../images/services/product-design-560.webp 560w, ../images/services/product-design-900.webp 900w" sizes="(min-width: 1120px) 280px, (min-width: 720px) 46vw, 100vw" alt="" width="560" height="700" loading="lazy" decoding="async"></a>
-        <div class="disc-top"><span class="disc-n">04</span></div>
-        <h3>Product Design</h3>
+      <article class="entry rv" id="product-design">
+        <a class="entry-media" href="service-product-design.html" tabindex="-1" aria-hidden="true"><img src="../images/services/product-design-560.webp" srcset="../images/services/product-design-560.webp 560w, ../images/services/product-design-900.webp 900w" sizes="(min-width: 1120px) 280px, (min-width: 720px) 46vw, 100vw" alt="" width="560" height="700" loading="lazy" decoding="async"></a>
+        <p class="cat"><span class="no">N°&nbsp;04</span> Calcaire</p>
+        <h3><a href="service-product-design.html">Product Design</a></h3>
         <p>Des écrans qu’on comprend du premier coup, sur téléphone comme sur ordinateur.</p>
-        <ul class="checks">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Identité visuelle et direction artistique</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Maquettes et prototypes UI/UX</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Design systems et refontes</li>
+        <ul class="deliv">
+          <li>Identité visuelle et direction artistique</li>
+          <li>Maquettes et prototypes UI/UX</li>
+          <li>Design systems et refontes</li>
         </ul>
-        <a class="link disc-more" href="service-product-design.html">En savoir plus<span class="sr-only">&nbsp;: Product Design</span> <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="link entry-more" href="service-product-design.html">En savoir plus<span class="sr-only">&nbsp;: Product Design</span> <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
     </div>
 
     <div class="system-note rv">
       <p class="serif">Pourquoi les quatre&nbsp;?</p>
       <p>Parce qu’elles dépendent les unes des autres. La stratégie décide de ce que le système de vente doit capter, le développement le fait fonctionner, et le design pousse les gens à l’utiliser. Quand une seule personne s’occupe de tout, moins de choses se perdent en route.</p>
-      <a href="#contact" class="link">Parler d’un projet <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#contact" class="link">Parlez-moi de votre projet <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
 </section>
 
-<!-- ═════════ WORK ═════════ -->
+<!-- ═════════ (02) WORK ═════════ -->
 <section id="work" class="ruled">
   <div class="wrap">
     <div class="sec-head split">
       <div>
-        <p class="eyebrow rv">Projets</p>
+        <p class="cat rv"><span class="no">(02)</span> Projets</p>
         <h2 class="h2 rv">Ce que j’ai <em>construit jusqu’ici.</em></h2>
       </div>
       <p class="lead rv">Une boutique en ligne, une automatisation de scoring de prospects, un tableau de bord e-commerce et une application d’orientation. Chaque page explique le problème de départ et où en est le projet aujourd’hui. Les études de cas sont en anglais.</p>
     </div>
 
-    <div class="pgrid">
-      <article class="pcard rv">
-        <a class="work-media" href="../project-yems.html" tabindex="-1" aria-hidden="true">
+    <div class="works">
+      <article class="work rv">
+        <a class="work-media" href="../project-yems.html" hreflang="en" tabindex="-1" aria-hidden="true">
           <img src="../images/work/yems-home-1200.webp" srcset="../images/work/yems-home-640.webp 640w, ../images/work/yems-home-1200.webp 1200w" sizes="(min-width: 820px) 46vw, 100vw" alt="" width="1200" height="750" loading="lazy" decoding="async">
-          <span class="corner"><svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
         </a>
-        <span class="label">E-commerce · Marque · Full-stack</span>
-        <h3><a href="../project-yems.html">YEM&rsquo;S</a></h3>
-        <p class="sub">Boutique en ligne d’une maison de chaussures et de maroquinerie à Cotonou</p>
+        <p class="cat">Boutique client, lancement à venir<span class="sep" aria-hidden="true"> · </span>E-commerce</p>
+        <h3><a href="../project-yems.html" hreflang="en">Une boutique en ligne de chaussures sur mesure, construite de bout en bout</a></h3>
+        <p class="sub"><b>YEM&rsquo;S</b>, boutique en ligne d’une maison de chaussures et de maroquinerie à Cotonou</p>
         <p>J’ai tout réalisé&nbsp;: la marque, les textes, un configurateur de chaussures sur mesure, une commande où le client paie à la livraison, et un écran d’administration pour l’atelier.</p>
         <div class="work-links">
-            <a class="link" href="../project-yems.html">Étude de cas (EN) <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="link" href="https://github.com/abou-arch/Site_ecommerce_Yem-s" target="_blank" rel="noopener">Code source <svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-          </div>
+          <a class="link" href="../project-yems.html" hreflang="en">Étude de cas <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="link" href="https://github.com/abou-arch/Site_ecommerce_Yem-s" target="_blank" rel="noopener">Code source <svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
       </article>
 
-      <article class="pcard rv">
-        <a class="work-media" href="../case-lead-scoring.html" tabindex="-1" aria-hidden="true">
+      <article class="work rv">
+        <a class="work-media" href="../case-lead-scoring.html" hreflang="en" tabindex="-1" aria-hidden="true">
           <div class="schema">
             <div style="width:100%;max-width:640px">
               <div class="flow">
                 <div class="node"><b>Formulaire</b><small>nouvelle demande</small></div><span class="arr"></span>
                 <div class="node"><b>Webhook</b><small>Make</small></div><span class="arr"></span>
-                <div class="node key"><b>Score</b><small>budget · intent · domain</small></div><span class="arr"></span>
-                <div class="node"><b>Sheet</b><small>score + niveau</small></div>
+                <div class="node key"><b>Score</b><small>budget · intention · domaine</small></div><span class="arr"></span>
+                <div class="node"><b>Google Sheet</b><small>score + niveau</small></div>
               </div>
               <div class="tiers"><span>chaud ≥ 80</span><span>tiède 40–79</span><span>froid &lt; 40</span></div>
             </div>
             <span class="schema-cap">Schéma du système</span>
           </div>
-          <span class="corner"><svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
         </a>
-        <span class="label">Automatisation · Vente</span>
-        <h3><a href="../case-lead-scoring.html">Lead Automation</a></h3>
-        <p class="sub">Moteur de scoring de prospects · prototype validé</p>
-        <p>Les réponses d’un formulaire sont notées et classées automatiquement en chaud, tiède et froid, puis inscrites dans une Google Sheet. Dans l’étude de cas, j’explique l’erreur que j’ai faite dans mon propre scoring, et comment je l’ai repérée.</p>
+        <p class="cat">Prototype validé<span class="sep" aria-hidden="true"> · </span>Automatisation</p>
+        <h3><a href="../case-lead-scoring.html" hreflang="en">Un moteur qui note chaque demande et la classe en chaud, tiède ou froid</a></h3>
+        <p class="sub"><b>Lead Automation</b>, moteur de scoring de prospects</p>
+        <p>Les réponses d’un formulaire sont notées et classées automatiquement, puis inscrites dans une Google Sheet. Dans l’étude de cas, j’explique l’erreur que j’ai faite dans mon propre scoring, et comment je l’ai repérée.</p>
         <div class="work-links">
-            <a class="link" href="../case-lead-scoring.html">Lire l’étude de cas (EN) <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
+          <a class="link" href="../case-lead-scoring.html" hreflang="en">Lire l’étude de cas <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
       </article>
 
-      <article class="pcard rv">
-        <a class="work-media" href="../project-olist.html" tabindex="-1" aria-hidden="true">
+      <article class="work rv">
+        <a class="work-media" href="../project-olist.html" hreflang="en" tabindex="-1" aria-hidden="true">
           <img src="../images/work/olist-1200.webp" srcset="../images/work/olist-640.webp 640w, ../images/work/olist-1200.webp 1200w" sizes="(min-width: 820px) 46vw, 100vw" alt="" width="1200" height="929" loading="lazy" decoding="async">
-          <span class="corner"><svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
         </a>
-        <span class="label">Données · Analyse</span>
-        <h3><a href="../project-olist.html">Olist E-commerce Dashboard</a></h3>
-        <p class="sub">Données publiques d&rsquo;e-commerce brésilien · tableau de bord interactif</p>
-        <p>Ventes, régions, catégories, délais de livraison et avis clients réunis dans un tableau de bord, pour voir où une boutique en ligne perd de l&rsquo;argent.</p>
+        <p class="cat">Données publiques<span class="sep" aria-hidden="true"> · </span>Analyse de données</p>
+        <h3><a href="../project-olist.html" hreflang="en">Là où une boutique en ligne perd de l’argent, dans un seul tableau de bord</a></h3>
+        <p class="sub"><b>Olist E-commerce Dashboard</b>, données publiques d&rsquo;e-commerce brésilien</p>
+        <p>Ventes, régions, catégories, délais de livraison et avis clients réunis dans un tableau de bord interactif.</p>
         <div class="work-links">
-            <a class="link" href="../project-olist.html">Notes du projet (EN) <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
+          <a class="link" href="../project-olist.html" hreflang="en">Notes du projet <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
       </article>
 
-      <article class="pcard rv">
-        <a class="work-media" href="../project-eidia.html" tabindex="-1" aria-hidden="true">
-          <img src="../images/work/eidia-1200.webp" srcset="../images/work/eidia-640.webp 640w, ../images/work/eidia-1200.webp 1200w" sizes="(min-width: 820px) 46vw, 100vw" alt="" width="1200" height="668" loading="lazy" decoding="async">
-          <span class="corner"><svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+      <article class="work rv">
+        <a class="work-media" href="../project-eidia.html" hreflang="en" tabindex="-1" aria-hidden="true">
+          <img src="../images/work/eidia-1200.webp" srcset="../images/work/eidia-640.webp 640w, ../images/work/eidia-1200.webp 1200w" sizes="(min-width: 820px) 46vw, 100vw" alt="" width="1200" height="668" loading="lazy" decoding="async" class="keep-left">
         </a>
-        <span class="label">Application web · EdTech</span>
-        <h3><a href="../project-eidia.html">Eidia Orientation</a></h3>
-        <p class="sub">Plateforme d’orientation pour étudiants</p>
+        <p class="cat">Application d’orientation<span class="sep" aria-hidden="true"> · </span>EdTech</p>
+        <h3><a href="../project-eidia.html" hreflang="en">Cinq filières d’ingénieur, et un questionnaire pour choisir entre elles</a></h3>
+        <p class="sub"><b>Eidia Orientation</b>, plateforme d’orientation pour étudiants</p>
         <p>Aide les étudiants à choisir entre cinq filières d’ingénieur (Full-stack, Cybersécurité, Big Data, IA et Robotique) grâce à un questionnaire en six étapes et un moteur de scoring pondéré.</p>
         <div class="work-links">
-            <a class="link" href="../project-eidia.html">Étude de cas (EN) <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="link" href="https://abou-arch.github.io/Systeme_d-orientation_d-eidia/#/" target="_blank" rel="noopener">Démo en ligne <svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-          </div>
+          <a class="link" href="../project-eidia.html" hreflang="en">Étude de cas <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="link" href="https://abou-arch.github.io/Systeme_d-orientation_d-eidia/#/" target="_blank" rel="noopener">Démo en ligne <svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
       </article>
-
-      <div class="note-card wide rv">
-        <p>Un bon projet commence par la bonne question.</p>
-        <a class="link" href="#contact">Un projet en tête&nbsp;? <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
     </div>
 
-    <div style="margin-top:clamp(56px,7vw,88px);display:flex;justify-content:center" class="rv">
-      <a href="../work.html" class="btn btn-ghost">Tous les projets <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <div class="system-note work-note rv">
+      <p class="serif">Un bon projet commence par la bonne question.</p>
+      <div class="actions">
+        <a href="#contact" class="btn btn-gold">Parlez-moi de votre projet <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="link" href="../work.html" hreflang="en">Tous les projets <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ═════════ ABOUT ═════════ -->
+<!-- ═════════ (03) ABOUT ═════════ -->
 <section id="about" class="light">
   <div class="wrap about-grid">
     <div class="about-head">
-      <p class="eyebrow rv">À propos</p>
+      <p class="cat rv"><span class="no">(03)</span> À propos</p>
       <h2 class="h2 rv">La personne derrière <em>le travail.</em></h2>
       <p class="pull rv">J’aime travailler des deux côtés&nbsp;: comprendre le client, et construire l’outil.</p>
-      <figure class="about-portrait rv"><img src="../images/about/about-portrait-677.webp" srcset="../images/about/about-portrait-480.webp 480w, ../images/about/about-portrait-677.webp 677w" sizes="(min-width: 920px) 380px, (min-width: 480px) 340px, 76vw" alt="Portrait d&rsquo;Abou Camara" width="677" height="973" loading="lazy" decoding="async"></figure>
+      <figure class="about-portrait rv">
+        <span class="bust"><img src="../images/about/about-portrait-677.webp" srcset="../images/about/about-portrait-480.webp 480w, ../images/about/about-portrait-677.webp 677w" sizes="(min-width: 920px) 380px, (min-width: 480px) 340px, 76vw" alt="Portrait d&rsquo;Abou Camara" width="677" height="973" loading="lazy" decoding="async"></span>
+        <figcaption class="cat"><span aria-hidden="true"><span class="no">Portrait</span> Abou Camara<span class="sep"> · </span></span>Fès, Maroc</figcaption>
+      </figure>
     </div>
 
     <div class="about-txt">
@@ -288,7 +292,7 @@
       <p class="rv">C’est donc comme ça que je travaille. J’écris le positionnement, je conçois le tunnel de vente, je code l’automatisation qui le fait tourner, et je documente le tout pour que vous puissiez vous en servir sans moi.</p>
       <p class="rv">Ce que je veux construire, ce sont des systèmes qu’une petite entreprise peut faire tourner au quotidien, qui ne promettent pas plus qu’ils ne font, et qui font gagner du temps.</p>
       <ul class="facts rv">
-        <li><small>Basé à</small><b>Fès, Maroc · à distance</b></li>
+        <li><small>Basé à</small><b>Fès, Maroc · travail à distance</b></li>
         <li><small>Formation</small><b>Ingénierie Big Data</b></li>
         <li><small>Langues de travail</small><b>Français et anglais</b></li>
         <li><small>Méthode</small><b>En direct, avec un point chaque semaine</b></li>
@@ -297,23 +301,23 @@
   </div>
 </section>
 
-<!-- ═════════ PROCESS ═════════ -->
+<!-- ═════════ (04) PROCESS ═════════ -->
 <section id="process" class="ruled">
   <div class="wrap">
     <div class="sec-head split">
       <div>
-        <p class="eyebrow rv">Ma méthode</p>
+        <p class="cat rv"><span class="no">(04)</span> Ma méthode</p>
         <h2 class="h2 rv">Du problème <em>au système.</em></h2>
       </div>
       <p class="lead rv">Écrire du code n’est qu’une étape sur cinq. Je commence par m’assurer de bien comprendre le problème, et je reste là après le lancement.</p>
     </div>
     <figure class="process-fig rv"><img src="../images/editorial/process-steps-1600.webp" srcset="../images/editorial/process-steps-960.webp 960w, ../images/editorial/process-steps-1600.webp 1600w" sizes="(min-width: 1240px) 1160px, 100vw" alt="" width="1600" height="686" loading="lazy" decoding="async"></figure>
     <ol class="steps">
-      <li class="step rv"><span class="n">01</span><h3>Comprendre</h3><p>Un appel de 30 minutes où je pose surtout des questions. Vous repartez avec deux ou trois pistes concrètes, qu’on travaille ensemble ou non.</p></li>
-      <li class="step rv"><span class="n">02</span><h3>Stratégiser</h3><p>Sous 48 heures, vous recevez une proposition écrite&nbsp;: périmètre, approche, délais, livrables et prix fixe.</p></li>
-      <li class="step rv"><span class="n">03</span><h3>Construire</h3><p>Je travaille par courtes itérations et je vous envoie un point chaque semaine. Vous pouvez consulter le travail en cours quand vous voulez.</p></li>
-      <li class="step rv"><span class="n">04</span><h3>Automatiser</h3><p>J’automatise les tâches répétitives et je connecte le tout aux outils que vous utilisez déjà, pour que personne n’ait à trier à la main.</p></li>
-      <li class="step rv"><span class="n">05</span><h3>Améliorer</h3><p>Lancement, transmission de tous les accès et de la documentation, et 30 jours de support. Ensuite, on améliore selon l’usage réel.</p></li>
+      <li class="step rv"><span class="n"><span class="no">01</span> Appel de 30 minutes</span><h3>Comprendre</h3><p>Un appel de 30 minutes où je pose surtout des questions. Vous repartez avec deux ou trois pistes concrètes, qu’on travaille ensemble ou non.</p></li>
+      <li class="step rv"><span class="n"><span class="no">02</span> Sous 48 heures</span><h3>Cadrer</h3><p>Sous 48 heures, vous recevez une proposition écrite&nbsp;: périmètre, approche, délais, livrables et prix fixe.</p></li>
+      <li class="step rv"><span class="n"><span class="no">03</span> Point hebdomadaire</span><h3>Construire</h3><p>Je travaille par courtes itérations et je vous envoie un point chaque semaine. Vous pouvez consulter le travail en cours quand vous voulez.</p></li>
+      <li class="step rv"><span class="n"><span class="no">04</span> Vos propres outils</span><h3>Automatiser</h3><p>J’automatise les tâches répétitives et je connecte le tout aux outils que vous utilisez déjà, pour que personne n’ait à trier à la main.</p></li>
+      <li class="step rv"><span class="n"><span class="no">05</span> 30 jours de support</span><h3>Améliorer</h3><p>Lancement, transmission de tous les accès et de la documentation, et 30 jours de support. Ensuite, on améliore selon l’usage réel.</p></li>
     </ol>
   </div>
 </section>
@@ -322,51 +326,25 @@
 <section id="credentials" class="section-tight" style="padding-top:0">
   <div class="wrap">
     <div class="cred-band rv">
-      <p><span class="label">Formation</span>Programmation, analyse de données, architecture logicielle et leadership, avec les certificats originaux.</p>
+      <p><span class="cat">Formation</span>Programmation, analyse de données, architecture logicielle et leadership, avec les certificats originaux.</p>
       <a href="../certificates.html" class="link">Voir les certifications (EN) <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
 </section>
 
-<!-- ═════════ CONTACT ═════════ -->
+<!-- ═════════ (05) CONTACT ═════════ -->
 <section id="contact" class="ruled">
   <div class="wrap contact-grid">
-    <div>
-      <p class="eyebrow rv">Travailler ensemble</p>
+    <div class="contact-head">
+      <p class="cat rv"><span class="no">(05)</span> Travailler ensemble</p>
       <h2 class="h2 rv">Un projet <em>en tête&nbsp;?</em></h2>
       <p class="lead rv">Je n’affiche pas de prix sur le site, parce que je ne peux pas vous donner un chiffre juste avant d’avoir compris le problème. Après le premier appel, vous recevez le périmètre et le coût par écrit, avant que le travail ne commence.</p>
-
-      <div class="offers">
-        <div class="offer rv">
-          <h3>Un projet</h3>
-          <p>Vous avez besoin d’une chose précise&nbsp;: un site, un outil, une automatisation.</p>
-          <ul class="checks">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Prix fixe, périmètre validé par écrit</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Un point d’avancement chaque semaine</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Transmission complète, 30 jours de support</li>
-          </ul>
-        </div>
-        <div class="offer rv">
-          <h3>Un accompagnement continu</h3>
-          <p>Vous préférez travailler dans la durée avec quelqu’un qui connaît déjà votre activité.</p>
-          <ul class="checks">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Développement et maintenance en continu</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Un point mensuel sur la suite</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Sans durée minimale</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="ways rv">
-        <div class="way"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><div><small>Réserver un appel de diagnostic de 30 minutes</small><a href="https://cal.com/abou-camara-arch/30min" target="_blank" rel="noopener">cal.com/abou-camara-arch</a></div></div>
-        <div class="way"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M22 7l-10 6L2 7"/></svg></span><div><small>Ou écrivez-moi directement, réponse sous 48 heures ouvrées</small><a href="mailto:aboucamara1107@gmail.com">aboucamara1107@gmail.com</a></div></div>
-      </div>
     </div>
 
     <form id="cf" class="cf rv" action="https://hook.eu1.make.com/vfn7hr7cp0bsqblbfxwaq5qmzly9iasa" method="post" data-sending="Envoi…" novalidate>
       <h3>Parlez-moi de votre projet</h3>
       <p>Quelques lignes suffisent. Je réponds sous 48 heures ouvrées.</p>
-      <div class="f-ok" id="ok" role="status" tabindex="-1">Merci, votre message est bien parti. Je réponds sous 48 heures ouvrées.</div>
+      <div class="f-ok" id="ok" role="status" tabindex="-1">Merci, votre message est bien parti. Je réponds sous 48 heures ouvrées. <a data-cal href="https://cal.com/abou-camara-arch/30min" target="_blank" rel="noopener">Ou réservez dès maintenant l’appel de 30 minutes</a>.</div>
       <div class="f-err" id="err" role="alert" tabindex="-1">L’envoi a échoué. <a href="mailto:aboucamara1107@gmail.com">Envoyez-le plutôt par e-mail</a>, votre texte est déjà rempli.</div>
       <div class="hp" aria-hidden="true">
         <label for="w">Laissez ce champ vide</label>
@@ -374,11 +352,11 @@
       </div>
       <div class="field-row">
         <div class="field">
-          <label for="n">Nom</label>
+          <label for="n">Nom <span class="req">(obligatoire)</span></label>
           <input id="n" name="name" type="text" autocomplete="name" maxlength="120" placeholder="Votre nom" required>
         </div>
         <div class="field">
-          <label for="e">E-mail</label>
+          <label for="e">E-mail <span class="req">(obligatoire)</span></label>
           <input id="e" name="email" type="email" autocomplete="email" maxlength="160" placeholder="vous@exemple.com" required>
         </div>
       </div>
@@ -396,25 +374,66 @@
         </div>
         <div class="field">
           <label for="b">Budget</label>
-          <select id="b" name="budget">
+          <select id="b" name="budget" aria-describedby="b-hint">
             <option>Moins de 1 000 €</option>
             <option>De 1 000 à 3 000 €</option>
             <option>De 3 000 à 10 000 €</option>
             <option>Plus de 10 000 €</option>
             <option selected>À définir ensemble</option>
           </select>
-          <small class="field-hint">En euros. Les budgets en FCFA ou en dirhams sont aussi les bienvenus.</small>
+          <small class="field-hint" id="b-hint">En euros. Les budgets en FCFA ou en dirhams sont aussi les bienvenus.</small>
         </div>
       </div>
       <div class="field">
-        <label for="m">Votre projet</label>
-        <textarea id="m" name="message" maxlength="5000" placeholder="Que voulez-vous obtenir, et pour quand ?" required></textarea>
+        <label for="m">Votre projet <span class="req">(obligatoire)</span></label>
+        <textarea id="m" name="message" maxlength="5000" placeholder="Que voulez-vous obtenir, et pour quand&nbsp;?" required></textarea>
       </div>
+      <noscript><p class="nojs-note">Ce formulaire a besoin de JavaScript. Écrivez à <a href="mailto:aboucamara1107@gmail.com">aboucamara1107@gmail.com</a> ou <a href="https://cal.com/abou-camara-arch/30min" target="_blank" rel="noopener">réservez l’appel de 30 minutes</a>.</p></noscript>
       <button type="submit" class="btn btn-gold btn-full">Envoyer ma demande <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       <p class="f-note">Vos informations restent confidentielles.</p>
     </form>
+
+    <div class="contact-more">
+      <div class="next rv">
+        <p class="cat">Ce qui se passe ensuite</p>
+        <ol>
+          <li><span class="no">01</span> Je réponds sous 48 heures ouvrées.</li>
+          <li><span class="no">02</span> Si le projet s’y prête, un appel de 30 minutes où je pose surtout des questions.</li>
+          <li><span class="no">03</span> Dans les 48 heures qui suivent l’appel, une proposition écrite&nbsp;: périmètre, délais et prix fixe.</li>
+        </ol>
+      </div>
+
+      <div class="offers">
+        <div class="offer rv">
+          <h3>Un projet</h3>
+          <p>Vous avez besoin d’une chose précise&nbsp;: un site, un outil, une automatisation.</p>
+          <ul class="deliv">
+            <li>Prix fixe, périmètre validé par écrit</li>
+            <li>Un point d’avancement chaque semaine</li>
+            <li>Transmission complète, 30 jours de support</li>
+          </ul>
+        </div>
+        <div class="offer rv">
+          <h3>Un accompagnement continu</h3>
+          <p>Vous préférez travailler dans la durée avec quelqu’un qui connaît déjà votre activité.</p>
+          <ul class="deliv">
+            <li>Développement et maintenance en continu</li>
+            <li>Un point mensuel sur la suite</li>
+            <li>Sans durée minimale</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ways rv">
+        <div class="way"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><div><small>Appel de diagnostic, sur cal.com</small><a href="https://cal.com/abou-camara-arch/30min" target="_blank" rel="noopener">Réserver un appel de 30 minutes</a></div></div>
+        <div class="way"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M22 7l-10 6L2 7"/></svg></span><div><small>Ou écrivez-moi directement</small><a href="mailto:aboucamara1107@gmail.com">aboucamara1107@gmail.com</a></div></div>
+      </div>
+    </div>
   </div>
 </section>
+
+<!-- phones: the primary action, docked once the hero has gone (motion.js) -->
+<div class="cta-dock"><a href="#contact" class="btn btn-gold">Parlez-moi de votre projet <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 </main>
 
 <!-- ═════════ FOOTER ═════════ -->
