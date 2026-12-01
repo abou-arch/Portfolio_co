@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════════════
-   Abou Camara — shared interaction layer
+   Abou Camara: shared interaction layer
    Every block is guarded, so the same file runs on every page.
    ══════════════════════════════════════════════════════════════════════ */
 (() => {
@@ -59,6 +59,8 @@
       mnav.classList.toggle('open', open);
       mnav.setAttribute('aria-hidden', String(!open));
       mnav.inert = !open;
+      // aria-modal: while the panel is open, nothing behind it can take focus
+      [hdr, $('#main'), $('footer'), $('.skip'), $('.cta-dock')].forEach(el => { if (el) el.inert = open; });
       burger.setAttribute('aria-expanded', String(open));
       document.body.classList.toggle('locked', open);
       (open ? close : burger).focus();
@@ -98,6 +100,23 @@
     }
   }
 
+  /* ── phones: the docked primary action appears once the hero buttons are gone,
+        and steps aside while the contact section is on screen ─────────────── */
+  const dock = $('.cta-dock');
+  const heroActions = $('.hero .actions');
+  const contact = $('#contact');
+  if (dock && heroActions && contact && 'IntersectionObserver' in window) {
+    let pastHero = false, atContact = false;
+    const paint = () => {
+      const show = pastHero && !atContact;
+      dock.classList.toggle('show', show);
+      dock.inert = !show;
+    };
+    dock.inert = true;
+    new IntersectionObserver(([en]) => { pastHero = !en.isIntersecting && en.boundingClientRect.top < 0; paint(); }).observe(heroActions);
+    new IntersectionObserver(([en]) => { atContact = en.isIntersecting; paint(); }, { rootMargin: '0px 0px -30% 0px' }).observe(contact);
+  }
+
   /* ── reveal on scroll ──────────────────────────────────────────────── */
   const targets = $$('.rv');
   if (targets.length) {
@@ -109,7 +128,7 @@
           if (!en.isIntersecting) return;
           // stagger elements that appear together, then drop the delay so later
           // transitions (hover, filters) are not held back by it
-          en.target.style.transitionDelay = Math.min(i * 80, 240) + 'ms';
+          en.target.style.transitionDelay = Math.min(i * 90, 270) + 'ms';
           en.target.addEventListener('transitionend', () => { en.target.style.transitionDelay = ''; }, { once: true });
           en.target.classList.add('on');
           obs.unobserve(en.target);
@@ -166,9 +185,35 @@
         d.get('message')
       ].join('\n'));
 
+    // invalid fields stay marked, with their message tied to them, until they are corrected
+    const fields = [...form.elements].filter(el => el.willValidate && el.name !== 'website');
+    const note = el => {
+      let n = document.getElementById(el.id + '-err');
+      if (!n) {
+        n = document.createElement('small');
+        n.className = 'field-err';
+        n.id = el.id + '-err';
+        el.after(n);
+        el.setAttribute('aria-describedby', [el.getAttribute('aria-describedby'), n.id].filter(Boolean).join(' '));
+      }
+      return n;
+    };
+    const check = el => {
+      const bad = !el.checkValidity();
+      if (bad) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+      note(el).textContent = bad ? el.validationMessage : '';
+      return !bad;
+    };
+    const mark = () => {
+      const bad = fields.filter(el => !check(el));
+      if (bad.length) bad[0].focus();
+      return !bad.length;
+    };
+    fields.forEach(el => el.addEventListener('input', () => { if (el.hasAttribute('aria-invalid')) check(el); }));
+
     form.addEventListener('submit', async e => {
       e.preventDefault();
-      if (!form.checkValidity()) { form.reportValidity(); return; }
+      if (!mark()) return;
       const d = new FormData(form);
       // Only bots fill the honeypot; leave it out otherwise so the scenario's "does not exist" filter passes.
       if (!d.get('website')) d.delete('website');
@@ -192,6 +237,14 @@
           signal: ctrl.signal
         });
         if (!res.ok) throw new Error(res.status);
+        // the success note offers the call next, with the name and email already filled in
+        const cal = ok && ok.querySelector('a[data-cal]');
+        if (cal) {
+          const u = new URL(cal.href);
+          u.searchParams.set('name', d.get('name'));
+          u.searchParams.set('email', d.get('email'));
+          cal.href = u.href;
+        }
         form.reset();
         if (ok) { ok.style.display = 'block'; ok.focus(); }
       } catch (_) {
