@@ -56,7 +56,7 @@ MARK = ('<svg class="mark" viewBox="0 0 64 64" aria-hidden="true">'
         '<path class="star" d="M26 42.4Q26.6 47.1 31.3 47.7Q26.6 48.3 26 53Q25.4 48.3 20.7 47.7Q25.4 47.1 26 42.4Z"/></svg>')
 
 # self-hosted latin subsets (fonts/): no third-party request, and the CSP only needs font-src 'self'
-FONTS = ('dmsans.woff2',)
+FONTS = ('dmsans.woff2', 'ebgaramond-normal.woff2')
 FONTS_HOME = ('dmsans.woff2', 'ebgaramond-normal.woff2', 'ebgaramond-italic.woff2')
 
 
@@ -64,7 +64,7 @@ T = {
  'en': dict(
    skip='Skip to content', home='Home', services='Services', projects='Projects', certs='Certifications',
    about='About', resources='Resources', contact='Contact', cta='Work together', overview='Overview',
-   svc_foot='Four disciplines, one system.', prj_foot='Four projects so far.', all_projects='All projects',
+   svc_foot='Four disciplines, one system.', prj_foot='Eight projects, four write-ups.', all_projects='All projects',
    reply='I reply within 48 working hours', tagline='Systems that bring you customers',
    foot_eyebrow='Have a project in mind?', foot_title='Let&rsquo;s make it real<span class="dot">.</span>', foot_btn='Start a project',
    rights='All rights reserved.', place='Fès, Morocco · Working remotely', open='Open menu', close='Close menu',

@@ -59,9 +59,9 @@
   --max:1240px;
   --gutter:clamp(16px,4.2vw,40px);
   --section:clamp(80px,10vw,136px);
-  --r-sm:2px;
-  --r:3px;
-  --r-lg:3px;
+  --r-sm:0;
+  --r:0;
+  --r-lg:0;
   --nav-h:76px;
   --ease:cubic-bezier(.22,.68,.28,1);
   --ease-out:cubic-bezier(.16,1,.3,1);
@@ -179,8 +179,7 @@ p{text-wrap:pretty}
 /* ─── header ────────────────────────────────────────────────────────── */
 #hdr{
   position:fixed;inset:0 0 auto 0;z-index:100;height:var(--nav-h);
-  background:rgba(245,244,240,.92);border-bottom:1px solid var(--line);
-  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  background:var(--bg);border-bottom:1px solid var(--line);
 }
 #hdr nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .menu{display:none}
@@ -901,6 +900,33 @@ pre code{background:none;border:0;padding:0;color:var(--ink-2);font-size:.88rem;
 .svc-others a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line-2);border-radius:var(--r-sm);font-size:.9rem;color:var(--ink-2);transition:all .2s}
 .svc-others a:hover{border-color:var(--ink);color:var(--ink)}
 .aside .btn-full{margin-top:20px}
+
+/* ─── Material register, site-wide (DESIGN.md) ─────────────────────────
+   Every page sets its titles in EB Garamond 400 with an italic second
+   voice, labels as catalogue small caps, rules instead of panels.      */
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;line-height:1.04}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--muted)}
+.display,.page-hero .display,.proj-hero h1{letter-spacing:-.02em;line-height:1}
+.proj-hero h1{font-size:clamp(2.8rem,4.8vw,4.6rem)}
+.h2,.cta-band h2,.chapter h2,.prose h2,.wcard-body h2{letter-spacing:-.015em;line-height:1.04}
+.foot-cta h2{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1}
+.prose h3,.res h3,.cert-body h2,.offer h3,.step h3{letter-spacing:-.005em}
+.proj-hero .standfirst{font-family:var(--serif);font-weight:400;letter-spacing:-.008em;line-height:1.2}
+.proj-hero .standfirst em{font-style:italic}
+.chapter .ch-label span{font-family:var(--sans);font-weight:500;font-size:.78rem;letter-spacing:.13em;color:var(--gold);font-variant-numeric:tabular-nums;margin-bottom:6px}
+.rel-body b{font-family:var(--serif);font-weight:400;font-size:1.4rem;letter-spacing:-.005em}
+.eyebrow,.label,.tag,.chapter .ch-label,.res .status{letter-spacing:.13em}
+.tag{border:0;padding:0;min-height:0;color:var(--gold)}
+.cert-img{background:none;padding:0}
+.label{color:var(--gold)}
+/* rules, not panels */
+.aside{background:none;padding:22px 0 0;border-top:1px solid var(--ink)}
+.cta-band{background:none;padding-inline:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.honest,.callout{background:none;padding-block:4px;padding-right:0}
+.callout.quiet{background:none}
+.cert-img img{box-shadow:none;border:1px solid var(--line)}
+.drop{box-shadow:none;border-color:var(--line-2)}
+.soc,.work-media .corner{border-radius:0}
 
 /* ─── reveal on scroll ──────────────────────────────────────────────── */
 .rv{opacity:0;transform:translateY(12px);transition:opacity .7s var(--ease-out),transform .7s var(--ease-out)}
