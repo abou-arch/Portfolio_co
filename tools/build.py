@@ -64,7 +64,7 @@ T = {
  'en': dict(
    skip='Skip to content', home='Home', services='Services', projects='Projects', certs='Certifications',
    about='About', resources='Resources', contact='Contact', cta='Work together', overview='Overview',
-   svc_foot='Four disciplines, one system.', prj_foot='Four projects so far.', all_projects='All projects',
+   svc_foot='Four disciplines, one system.', prj_foot='Eight projects, four write-ups.', all_projects='All projects',
    reply='I reply within 48 working hours', tagline='Systems that bring you customers',
    foot_eyebrow='Have a project in mind?', foot_title='Let&rsquo;s make it real<span class="dot">.</span>', foot_btn='Start a project',
    rights='All rights reserved.', place='Fès, Morocco · Working remotely', open='Open menu', close='Close menu',
