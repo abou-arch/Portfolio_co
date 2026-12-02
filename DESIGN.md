@@ -4,8 +4,11 @@ Written from the shipped code (`style.css`, `src/pages/index.html`, `src/pages/f
 `motion.js`, `tools/build.py`). The direction contract it implements is `.bunshin/direction.md`
 (local, not committed).
 
-Scope today: the two home pages (`index.html`, `fr/index.html`, body class `home`). The other
-pages still use the earlier style and will be repainted from this system.
+Scope: the whole site. The home pages (body class `home`) carry the full catalogue layout;
+every other page shares the same layer ("Material register, site-wide" block in `style.css`):
+EB Garamond titles with an italic second voice, square corners (`--r-sm`, `--r`, `--r-lg` = 0),
+an opaque header with no blur, labels and tags as brass small caps, chapter numbers as
+catalogue labels, rules instead of panels (aside, CTA band, callouts, certificate thumbnails).
 
 ## Idea
 A small catalogue of one practice. Warm ivory page, near-black ink, brass only on small labels.

@@ -56,7 +56,7 @@ MARK = ('<svg class="mark" viewBox="0 0 64 64" aria-hidden="true">'
         '<path class="star" d="M26 42.4Q26.6 47.1 31.3 47.7Q26.6 48.3 26 53Q25.4 48.3 20.7 47.7Q25.4 47.1 26 42.4Z"/></svg>')
 
 # self-hosted latin subsets (fonts/): no third-party request, and the CSP only needs font-src 'self'
-FONTS = ('dmsans.woff2',)
+FONTS = ('dmsans.woff2', 'ebgaramond-normal.woff2')
 FONTS_HOME = ('dmsans.woff2', 'ebgaramond-normal.woff2', 'ebgaramond-italic.woff2')
 
 
